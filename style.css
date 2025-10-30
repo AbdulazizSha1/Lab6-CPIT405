@@ -1,0 +1,27 @@
+div{
+   text-align: center;
+}
+
+h3{
+    margin-top: 50px;
+}
+
+#like,#dislike {
+   padding: 10px 20px;
+   cursor: pointer;
+
+
+}
+
+
+
+button[type = submit], button[type = reset] {
+   background-color: #4CAF50;
+   border: none;
+   color: white;
+   padding: 10px 20px;
+   text-decoration: none;
+   margin: 4px 2px;
+   cursor: pointer;
+
+}
